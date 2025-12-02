@@ -11,6 +11,15 @@ A comprehensive full-stack quiz application built with Next.js and MongoDB. Teac
 - **Results Tracking**: Students can view their quiz history and scores
 - **Responsive Design**: Works seamlessly on desktop and mobile devices
 
+## Snippets
+- **Home Page**:<img width="1263" height="714" alt="Screenshot 2025-12-02 at 16 41 50" src="https://github.com/user-attachments/assets/939f5903-a57c-4940-a1cf-d4b41af839b2" />
+- **Teacher Dashboard**:<img width="1504" height="758" alt="Screenshot 2025-12-02 at 17 07 09" src="https://github.com/user-attachments/assets/e8071032-4e8e-4b4e-902e-f631c20681e7" />
+- **Student Dashboard**:<img width="1119" height="451" alt="Screenshot 2025-12-02 at 17 08 27" src="https://github.com/user-attachments/assets/19968d4d-f0fa-4e39-b716-5d4f08bdfd06" />
+- **Quiz Demo Question (The actual question and options cannot be selected/copy-pasted)**:<img width="1068" height="614" alt="Screenshot 2025-12-02 at 17 08 50" src="https://github.com/user-attachments/assets/37813440-4ab6-4da2-92a6-8c5f98ec75ae" />
+
+
+
+
 ## Tech Stack
 
 - **Frontend**: Next.js 16, React 19, TypeScript, Tailwind CSS
